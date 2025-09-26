@@ -1,0 +1,17 @@
+### Get all cards
+GET http://localhost:3000/cards
+
+### Get card by ID
+GET http://localhost:3000/cards/2
+
+### Add new card
+POST http://localhost:3000/cards
+Content-Type: application/json
+
+{
+  "suit": "Clubs",
+  "value": "Jack"
+}
+
+### Delete card
+DELETE http://localhost:3000/cards/1
